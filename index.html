@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="pt-BR" class="scroll-smooth">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>JC TEAM Brazilian Jiu-Jitsu | Sapiranga - RS</title>
+<meta name="description" content="Academia de Jiu-Jitsu no Centro de Sapiranga. Força, Disciplina e Respeito. Agende sua aula pelo WhatsApp.">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;700&family=Oswald:wght@500;700&display=swap" rel="stylesheet">
+<script src="https://cdn.tailwindcss.com"></script>
+<script>
+tailwind.config={theme:{extend:{colors:{ink:'#0a0a0a',coal:'#141414',gold:'#f59e0b',amber2:'#eab308'},fontFamily:{display:['Oswald','Impact','sans-serif'],body:['Inter','system-ui','sans-serif']}}}}
+</script>
+<style>
+a:focus-visible{outline:3px solid #fff;outline-offset:3px}
+section{scroll-margin-top:5rem}
+.belt{height:28px;background:#141414;border-block:1px solid #2a2a2a;position:relative}
+.belt::before{content:"";position:absolute;left:0;right:0;top:8px;bottom:8px;border-block:1px dashed #3f3f3f}
+.belt::after{content:"";position:absolute;top:0;bottom:0;right:8%;width:130px;background:repeating-linear-gradient(90deg,#f59e0b 0 16px,#fff 16px 24px) 12px 0/96px 100% no-repeat,#f59e0b}
+</style>
+</head>
+<body class="bg-ink text-zinc-300 font-body antialiased">
+
+<svg class="hidden">
+  <symbol id="wa" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 21l1.65-4.8A9 9 0 1 1 8 19.5L3 21z"/><path d="M9 9c0 3.5 2.5 6 6 6l1-1.5-2-1-1 1c-1.2-.5-2-1.300-2.500-2.500l1-1-1-2L9 9z"/></symbol>
+</svg>
+
+<div id="site-header"></div>
+<script src="header.js"></script>
+
+<main>
+<section id="inicio" class="flex items-center px-4 pt-28 pb-12 bg-[radial-gradient(ellipse_at_50%_0%,rgba(245,158,11,.18),transparent_60%)]">
+    <div class="w-full max-w-5xl mx-auto text-center">
+      <h1>
+        <img src="img/banner-jc.jpg" alt="JC Team Brazilian Jiu-Jitsu - Força, Disciplina e Respeito" class="block w-full max-w-4xl h-auto mx-auto rounded-sm">
+      </h1>
+      <a data-wa href="#" target="_blank" rel="noopener" class="mt-8 inline-flex items-center gap-3 bg-gold hover:bg-amber2 text-ink font-bold px-8 py-4 rounded-sm transition">
+        <svg class="w-6 h-6"><use href="#wa"/></svg>Agende sua aula no WhatsApp
+      </a>
+    </div>
+  </section>
+
+  <div class="belt" aria-hidden="true"></div>
+
+  <section id="jiu-jitsu" class="py-20 px-4">
+    <div class="max-w-6xl mx-auto grid md:grid-cols-2 gap-10 md:gap-16">
+      <div>
+        <h2 class="font-display font-bold uppercase text-4xl md:text-6xl text-gold leading-tight">O que é o Jiu-Jitsu</h2>
+        <p class="mt-6 text-lg leading-relaxed">Conhecido como a <strong class="text-white">arte suave</strong>, o Jiu-Jitsu usa técnica, posicionamento e alavancas para que uma pessoa menor consiga controlar um adversário maior e mais forte.</p>
+      </div>
+      <dl class="divide-y divide-white/10 border-y border-white/10">
+        <div class="py-5"><dt class="font-display uppercase text-xl text-white">Alavancas</dt><dd class="mt-1">A técnica vale mais que a força bruta: cada movimento aproveita o peso e o equilíbrio do oponente.</dd></div>
+        <div class="py-5"><dt class="font-display uppercase text-xl text-white">Defesa pessoal</dt><dd class="mt-1">Ensina a se proteger e controlar situações de risco, priorizando o domínio em vez de golpes.</dd></div>
+        <div class="py-5"><dt class="font-display uppercase text-xl text-white">Saúde e mente</dt><dd class="mt-1">Melhora o condicionamento, alivia o estresse e desenvolve foco, paciência e autoconfiança.</dd></div>
+      </dl>
+    </div>
+  </section>
+
+  <section id="pilares" class="py-20 px-4 bg-coal">
+    <div class="max-w-6xl mx-auto">
+      <h2 class="font-display font-bold uppercase text-4xl md:text-5xl text-gold text-center">Nossos pilares</h2>
+      <div class="mt-12 grid md:grid-cols-3 gap-6">
+        <article class="bg-ink border-t-4 border-gold p-8">
+          <h3 class="font-display uppercase text-3xl text-white">Força</h3>
+          <p class="mt-3">Corpo mais resistente, ágil e flexível, com evolução a cada treino.</p>
+        </article>
+        <article class="bg-ink border-t-4 border-gold p-8">
+          <h3 class="font-display uppercase text-3xl text-white">Disciplina</h3>
+          <p class="mt-3">Constância e dedicação no tatame que você leva para o trabalho, os estudos e a vida.</p>
+        </article>
+        <article class="bg-ink border-t-4 border-gold p-8">
+          <h3 class="font-display uppercase text-3xl text-white">Respeito</h3>
+          <p class="mt-3">Cuidado com colegas e professores, humildade para aprender e ajudar quem está começando.</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <div class="belt" aria-hidden="true"></div>
+
+  <section id="contato" class="py-20 px-4">
+    <div class="max-w-6xl mx-auto grid md:grid-cols-2 gap-10">
+      <div>
+        <h2 class="font-display font-bold uppercase text-4xl md:text-5xl text-gold">Venha treinar</h2>
+        <address class="mt-8 not-italic space-y-6 text-lg">
+          <p><strong class="block text-white">Endereço</strong>R. Tiradentes, 711 - Centro<br>Sapiranga - RS, 93800-114</p>
+          <p><strong class="block text-white">Telefone e WhatsApp</strong><a href="tel:+5551991396508" class="hover:text-gold">(51) 99139-6508</a></p>
+        </address>
+        <div class="mt-8 flex flex-wrap gap-4">
+          <a data-wa href="#" target="_blank" rel="noopener" class="inline-flex items-center gap-2 bg-gold hover:bg-amber2 text-ink font-bold px-6 py-3 rounded-sm transition"><svg class="w-5 h-5"><use href="#wa"/></svg>Agende sua aula</a>
+          <a href="https://www.google.com/maps/search/?api=1&query=R.+Tiradentes,+711,+Sapiranga+-+RS" target="_blank" rel="noopener" class="border border-gold text-gold hover:bg-gold hover:text-ink font-bold px-6 py-3 rounded-sm transition">Ver rota no mapa</a>
+        </div>
+      </div>
+      <iframe title="Mapa da JC Team" src="https://www.google.com/maps?q=R.+Tiradentes,+711,+Centro,+Sapiranga+-+RS,+93800-114&output=embed" loading="lazy" class="w-full h-80 md:h-full min-h-[320px] border border-white/10 grayscale contrast-125"></iframe>
+    </div>
+  </section>
+</main>
+
+<footer class="border-t border-white/10 bg-coal py-8 px-4 text-center text-sm text-zinc-400">
+  &copy; <span id="ano">2026</span> JC TEAM Brazilian Jiu-Jitsu. Todos os direitos reservados.
+</footer>
+
+<script>
+const url='https://wa.me/5551991396508?text='+encodeURIComponent('Olá! Quero agendar uma aula de Jiu-Jitsu na JC Team.');
+document.querySelectorAll('[data-wa]').forEach(a=>a.href=url);
+document.getElementById('ano').textContent=new Date().getFullYear();
+</script>
+</body>
+</html>

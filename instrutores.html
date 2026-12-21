@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="pt-BR" class="scroll-smooth">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Instrutores | JC TEAM Brazilian Jiu-Jitsu</title>
+<meta name="description" content="Conheça o Professor José, instrutor de Jiu-Jitsu da JC Team em Sapiranga - RS.">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;700&family=Oswald:wght@500;700&display=swap" rel="stylesheet">
+<script src="https://cdn.tailwindcss.com"></script>
+<script>
+tailwind.config={theme:{extend:{colors:{ink:'#0a0a0a',coal:'#141414',gold:'#f59e0b',amber2:'#eab308'},fontFamily:{display:['Oswald','Impact','sans-serif'],body:['Inter','system-ui','sans-serif']}}}}
+</script>
+<style>
+a:focus-visible,button:focus-visible{outline:3px solid #fff;outline-offset:3px}
+.belt{height:28px;background:#141414;border-block:1px solid #2a2a2a;position:relative}
+.belt::before{content:"";position:absolute;left:0;right:0;top:8px;bottom:8px;border-block:1px dashed #3f3f3f}
+.belt::after{content:"";position:absolute;top:0;bottom:0;right:8%;width:130px;background:repeating-linear-gradient(90deg,#f59e0b 0 16px,#fff 16px 24px) 12px 0/96px 100% no-repeat,#f59e0b}
+</style>
+</head>
+<body class="bg-ink text-zinc-300 font-body antialiased min-h-screen flex flex-col">
+
+<svg class="hidden">
+  <symbol id="wa" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 21l1.65-4.8A9 9 0 1 1 8 19.5L3 21z"/><path d="M9 9c0 3.5 2.5 6 6 6l1-1.5-2-1-1 1c-1.2-.5-2-1.300-2.500-2.500l1-1-1-2L9 9z"/></symbol>
+</svg>
+
+<div id="site-header"></div>
+<script src="header.js"></script>
+
+<main class="flex-1">
+  <section class="px-4 pt-36 pb-16 md:pt-44 md:pb-24 text-center bg-[radial-gradient(ellipse_at_50%_0%,rgba(245,158,11,.18),transparent_65%)]">
+    <h1 class="font-display font-bold uppercase text-gold leading-none text-5xl sm:text-7xl lg:text-9xl">Instrutores</h1>
+  </section>
+
+  <div class="belt" aria-hidden="true"></div>
+
+  <section class="py-16 md:py-20 px-4">
+    <article class="max-w-6xl mx-auto grid md:grid-cols-[minmax(0,380px)_1fr] gap-8 md:gap-12 items-start bg-coal border border-white/10 p-5 md:p-8">
+      <img src="img/professor-jose.jpg" alt="Professor José" class="w-full aspect-[4/5] object-cover bg-ink">
+      <div>
+        <h2 class="font-display font-bold uppercase text-4xl md:text-5xl text-gold">Professor José</h2>
+        <p class="mt-5 text-lg leading-relaxed">Faixa Preta da equipe JC TEAM BRAZILIAN JIU-JITSU, competidor premiado e professor de História, lidera as turmas de Jiu-Jitsu Infantil e Adulto da JC Team.</p>
+        <button id="mais" type="button" aria-expanded="false" aria-controls="bio" class="mt-8 bg-gold hover:bg-amber2 text-ink font-bold px-7 py-3 rounded-sm transition">+ VER MAIS</button>
+        <div id="bio" hidden class="mt-8 pt-6 border-t border-white/10 space-y-6">
+          <div>
+            <h3 class="font-display uppercase text-xl text-white">Graduação</h3>
+            <p class="mt-1">Faixa Preta da equipe JC TEAM BRAZILIAN JIU-JITSU.</p>
+          </div>
+          <div>
+            <h3 class="font-display uppercase text-xl text-white">Conquistas</h3>
+            <ul class="mt-2 list-disc pl-5 space-y-1 marker:text-gold">
+              <li>Top Ranking invicto em 2019</li>
+              <li>Campeão em duas Copas América (2019 e 2021)</li>
+              <li>Campeão em duas Copas Challenger</li>
+              <li>3º lugar no Brasileiro 2021 CBJJ</li>
+            </ul>
+          </div>
+          <div>
+            <h3 class="font-display uppercase text-xl text-white">Formação</h3>
+            <p class="mt-1">Professor de História e cursando Bacharel em Educação Física.</p>
+          </div>
+          <div>
+            <h3 class="font-display uppercase text-xl text-white">Turmas de Jiu-Jitsu Infantil e Adulto</h3>
+            <p class="mt-1">Fundamentos, Iniciantes, Intermediário e Defesa Pessoal.</p>
+          </div>
+          <div>
+            <h3 class="font-display uppercase text-xl text-white">Aulas particulares</h3>
+            <p class="mt-1">Aulas particulares e para pequenos grupos disponíveis sob consulta.</p>
+            <a href="https://wa.me/5551991396508?text=Ol%C3%A1!%20Tenho%20interesse%20em%20aulas%20particulares%20ou%20em%20pequenos%20grupos." target="_blank" rel="noopener" class="mt-4 inline-flex items-center gap-2 border border-gold text-gold hover:bg-gold hover:text-ink font-bold px-6 py-3 rounded-sm transition"><svg class="w-5 h-5"><use href="#wa"/></svg>Consultar no WhatsApp</a>
+          </div>
+        </div>
+      </div>
+    </article>
+  </section>
+</main>
+
+<footer class="border-t border-white/10 bg-coal py-8 px-4 text-center text-sm text-zinc-400">
+  &copy; <span id="ano">2026</span> JC TEAM Brazilian Jiu-Jitsu. Todos os direitos reservados.
+</footer>
+
+<script>
+const url='https://wa.me/5551991396508?text='+encodeURIComponent('Olá! Quero agendar uma aula de Jiu-Jitsu na JC Team.');
+document.querySelectorAll('[data-wa]').forEach(a=>a.href=url);
+document.getElementById('ano').textContent=new Date().getFullYear();
+const botao=document.getElementById('mais'),bio=document.getElementById('bio');
+botao.addEventListener('click',()=>{
+  bio.hidden=!bio.hidden;
+  botao.setAttribute('aria-expanded',String(!bio.hidden));
+  botao.textContent=bio.hidden?'+ VER MAIS':'− VER MENOS';
+});
+</script>
+</body>
+</html>
