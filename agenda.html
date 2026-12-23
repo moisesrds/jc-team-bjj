@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="pt-BR" class="scroll-smooth">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Agenda | JC TEAM Brazilian Jiu-Jitsu</title>
+<meta name="description" content="Horários das aulas de Jiu-Jitsu e Open Mat da JC Team em Sapiranga - RS.">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;700&family=Oswald:wght@500;700&display=swap" rel="stylesheet">
+<script src="https://cdn.tailwindcss.com"></script>
+<script>
+tailwind.config={theme:{extend:{colors:{ink:'#0a0a0a',coal:'#141414',gold:'#f59e0b',amber2:'#eab308'},fontFamily:{display:['Oswald','Impact','sans-serif'],body:['Inter','system-ui','sans-serif']}}}}
+</script>
+<style>
+a:focus-visible,button:focus-visible{outline:3px solid #fff;outline-offset:3px}
+.belt{height:28px;background:#141414;border-block:1px solid #2a2a2a;position:relative}
+.belt::before{content:"";position:absolute;left:0;right:0;top:8px;bottom:8px;border-block:1px dashed #3f3f3f}
+.belt::after{content:"";position:absolute;top:0;bottom:0;right:8%;width:130px;background:repeating-linear-gradient(90deg,#f59e0b 0 16px,#fff 16px 24px) 12px 0/96px 100% no-repeat,#f59e0b}
+</style>
+</head>
+<body class="bg-ink text-zinc-300 font-body antialiased min-h-screen flex flex-col">
+
+<div id="site-header"></div>
+<script src="header.js"></script>
+
+<main class="flex-1">
+  <section class="px-4 pt-32 pb-16 md:pt-44 md:pb-24 text-center bg-[radial-gradient(ellipse_at_50%_0%,rgba(245,158,11,.18),transparent_65%)]">
+    <h1 class="font-display font-bold uppercase text-gold leading-none text-6xl sm:text-7xl lg:text-9xl">Agenda</h1>
+    <p class="mt-5 text-lg text-white">Horários das aulas durante a semana</p>
+  </section>
+
+  <div class="belt" aria-hidden="true"></div>
+
+  <section class="py-16 md:py-20 px-4">
+    <div class="max-w-6xl mx-auto grid sm:grid-cols-2 lg:grid-cols-3 gap-6">
+      <article class="bg-coal border-t-4 border-gold p-6">
+        <h2 class="font-display uppercase text-3xl text-gold">Segunda</h2>
+        <ul class="mt-4 divide-y divide-white/10">
+          <li class="flex justify-between gap-3 py-3"><span>Kids</span><strong class="text-white">18:00</strong></li>
+          <li class="flex justify-between gap-3 py-3"><span>Jiu-Jítsu Adulto</span><strong class="text-white">19:00</strong></li>
+        </ul>
+      </article>
+
+      <article class="bg-coal border-t-4 border-zinc-700 p-6">
+        <h2 class="font-display uppercase text-3xl text-zinc-400">Terça</h2>
+        <p class="mt-4 py-3 text-zinc-400">Fechado</p>
+      </article>
+
+      <article class="bg-coal border-t-4 border-gold p-6">
+        <h2 class="font-display uppercase text-3xl text-gold">Quarta</h2>
+        <ul class="mt-4 divide-y divide-white/10">
+          <li class="flex justify-between gap-3 py-3"><span>Kids</span><strong class="text-white">18:00</strong></li>
+          <li class="flex justify-between gap-3 py-3"><span>Jiu-Jítsu Adulto</span><strong class="text-white">19:00</strong></li>
+        </ul>
+      </article>
+
+      <article class="bg-coal border-t-4 border-zinc-700 p-6">
+        <h2 class="font-display uppercase text-3xl text-zinc-400">Quinta</h2>
+        <p class="mt-4 py-3 text-zinc-400">Fechado</p>
+      </article>
+
+      <article class="bg-coal border-t-4 border-gold p-6">
+        <h2 class="font-display uppercase text-3xl text-gold">Sexta</h2>
+        <ul class="mt-4 divide-y divide-white/10">
+          <li class="flex justify-between gap-3 py-3"><span>Kids</span><strong class="text-white">18:00</strong></li>
+             <li class="flex justify-between gap-3 py-3"><span>Jiu-Jítsu Adulto</span><strong class="text-white">18:00</strong></li>
+        </ul>
+      </article>
+
+      <article class="bg-coal border-t-4 border-gold p-6">
+        <h2 class="font-display uppercase text-3xl text-gold">Sábado</h2>
+        <ul class="mt-4 divide-y divide-white/10">
+          <li class="flex justify-between gap-3 py-3"><span>Open Mat Kids</span><strong class="text-white">10:00</strong></li>
+          <li class="flex justify-between gap-3 py-3"><span>Open Mat Adulto</span><strong class="text-white">11:00</strong></li>
+        </ul>
+      </article>
+    </div>
+
+    <div class="mt-12 text-center">
+      <a href="https://wa.me/5551991396508?text=Ol%C3%A1!%20Quero%20agendar%20uma%20aula%20experimental." target="_blank" rel="noopener" class="inline-block bg-gold hover:bg-amber2 text-ink font-bold px-8 py-4 rounded-sm transition">Agende sua aula experimental</a>
+    </div>
+  </section>
+</main>
+
+<footer class="border-t border-white/10 bg-coal py-8 px-4 text-center text-sm text-zinc-400">
+  &copy; <span id="ano">2026</span> JC TEAM Brazilian Jiu-Jitsu. Todos os direitos reservados.
+</footer>
+
+<script>
+document.getElementById('ano').textContent=new Date().getFullYear();
+</script>
+</body>
+</html>
